@@ -146,7 +146,7 @@ For now, WSL2 can't work with adb directly, so to run commands like `buildozer -
 #### 1. Have adb in Windows side
 Must be on the same version as in Linux side. Which can be obtained by
 ```
-wherever\is\Kivy-Easier.exe run find /home/kivy/.buildozer/android/platform -name "adb" -exec {} --version \;
+wherever\is\Kivy-Easier.exe run find /home/kivy/.buildozer/android/platform -type f -name "adb" -exec {} --version \;
 ```
 [Here](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) is the latest platform-tools for Windows.
 
@@ -159,7 +159,7 @@ Note: You have to run this every time the server is killed.
 
 #### 3. Configure the adb server socket in Linux side
 ```
-find /home/kivy/.buildozer/android/platform -name "adb" -exec {} kill-server \;
+find /home/kivy/.buildozer/android/platform -type f -name "adb" -exec {} kill-server \;
 ```
 ```
 export ADB_SERVER_SOCKET=tcp:YOURIP:5037
@@ -168,7 +168,7 @@ change YOURIP to your ip. You can obtain it with `ipconfig` in Windows side.
 
 #### 4. Make sure everything is ok
 ```
-find /home/kivy/.buildozer/android/platform -name "adb" -exec {} devices \;
+find /home/kivy/.buildozer/android/platform -type f -name "adb" -exec {} devices \;
 ```
 
 #### 4. Run your stuff
