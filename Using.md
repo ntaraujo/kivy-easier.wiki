@@ -77,7 +77,7 @@ restore/install backup tarball:
 >Kivy-Easier.exe clean
 ```
 
-## 📀 Compile your project by accessing the distro terminal
+## 💽 Compile your project by accessing the distro terminal
 
 #### 1. Open the WSL Terminal
 If you use Windows Terminal, will appear the Kivy-Easier option to you in the "˅";
