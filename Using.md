@@ -151,9 +151,9 @@ wherever\is\Kivy-Easier.exe run find /home/kivy/.buildozer/android/platform -typ
 [Here](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) is the latest platform-tools for Windows.
 
 #### 2. Start adb server in Windows side
-If your adb.exe is in "C:/Users/You/Downloads/platform-tools/", run:
+If your adb.exe is in "C:\Users\You\Downloads\platform-tools\", run:
 ```
-C:/Users/You/Downloads/platform-tools/adb -a -P 5037 nodaemon server
+C:\Users\You\Downloads\platform-tools\adb -a -P 5037 nodaemon server
 ```
 Note: You have to run this every time the server is killed.
 
@@ -171,7 +171,7 @@ change YOURIP to your ip. You can obtain it with `ipconfig` in Windows side.
 find /home/kivy/.buildozer/android/platform -type f -name "adb" -exec {} devices \;
 ```
 
-#### 4. Run your stuff
+#### 5. Run your stuff
 That's it. Now commands like
 ```
 buildozer -v android deploy run
