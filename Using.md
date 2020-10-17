@@ -144,7 +144,7 @@ Note: buildozer commands have to be run once to exist the .buildozer folder.
 For now, WSL2 can't work with adb directly, so to run commands like `buildozer -v android deploy run`:
 
 #### 1. Have adb in Windows side
-Has to be in the same version as in Linux side. Which can be obtained by
+Must be on the same version as in Linux side. Which can be obtained by
 ```
 wherever\is\Kivy-Easier.exe run find /home/kivy/.buildozer/android/platform -name "adb" -exec {} --version \;
 ```
