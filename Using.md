@@ -1,4 +1,4 @@
-## exe Usage
+## 👨‍💻 exe Usage
 
 ```dos
 Usage :
@@ -77,7 +77,7 @@ restore/install backup tarball:
 >Kivy-Easier.exe clean
 ```
 
-## Compile your project by accessing the distro terminal
+## 📀 Compile your project by accessing the distro terminal
 
 #### 1. Open the WSL Terminal
 If you use Windows Terminal, will appear the Kivy-Easier option to you in the "˅";
@@ -114,7 +114,7 @@ The process is commonly boring, get a coffe.
 
 ![](https://badgen.net/badge/size/6.31GB/?label=expected+size)
 
-## Compile your project without having to access the distro terminal
+## 💿 Compile your project without having to access the distro terminal
 
 #### 1. Open your preferred terminal in the project directory
 You can press shift + right click in the File Explorer to show the option "Open PowerShell window here" or:
@@ -138,7 +138,7 @@ wherever\is\Kivy-Easier.exe run buildozer -v android debug
 
 ![](https://badgen.net/badge/size/6.31GB/?label=expected+size)
 
-## Using adb in WSL2
+## 📲 Using adb in WSL2
 Note: buildozer commands have to be run once to exist the .buildozer folder.
 
 For now, WSL2 can't work with adb directly, so to run commands like `buildozer -v android deploy run`:
