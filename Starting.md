@@ -30,6 +30,8 @@ Kivy-Easier.exe config --default-user kivy
 ```
 Now, when you open the distro, will be logged in as a non-root user.
 
+Tip: shift + right click in the File Explorer show the option "Open PowerShell window here"
+
 ## 👀 Optional
 
 #### 1. Create a new user and set its password
