@@ -27,9 +27,9 @@ The needed packages to buildozer works in arch linux, at this moment, are:
 
 Create a chroot with them in a folder that doesn't exist yet (change ROOTFS to a folder of your choice):
 ```
-mkarchroot ROOTFS lld python-virtualenv python-filelock git zip unzip jdk8-openjdk python-pip autoconf libtool pkg-config zlib cython gzip patch gcc make automake sed sudo pacman
+mkarchroot ROOTFS lld python-virtualenv python-filelock git zip unzip jdk8-openjdk python-pip autoconf libtool pkg-config zlib cython gzip patch gcc make automake sed sudo pacman util-linux
 ```
-We installed `sudo` and `pacman` to a future need and if the user want to change the environment. You may want to install `base`, `base-devel`, `linux` and `linux-firmware` too.
+We installed `sudo` and `pacman` to a future need and if the user want to change the environment. `util-linux` is to automount Windows directories. You may want to install `base`, `base-devel`, `linux` and `linux-firmware` too.
 
 #### 3. Configure the user
 Change the permissions of sudoers file:
@@ -65,10 +65,10 @@ Comment line 35 in "ROOTFS/etc/pacman.conf". Must stay like this:
 ```
 #CheckSpace
 ```
-Enter the chroot and install some packages (unnecessary for buildozer, by itself):
+Enter the chroot and install fakeroot package (unnecessary for buildozer, by itself, but to makepkg):
 ```
 sudo arch-chroot ROOTFS
-pacman -S fakeroot util-linux --needed
+pacman -S fakeroot --needed
 ```
 The next steps have to be run as non-root user (`sudo -u kivy`) and in a directory which this user has access:
 ```
@@ -93,7 +93,7 @@ pip install buildozer
 #### 6. Cleanup the distro (Optional)
 
 ```
-pacman -R fakeroot util-linux
+pacman -R fakeroot
 pacman -Scc
 rm -rf ncurses5-compat-libs
 exit
