@@ -7,13 +7,13 @@
 
 #### 1. [Download](https://github.com/ntaraujo/kivy-easier/releases/latest) compressed installer
 
-![](https://badgen.net/badge/size/401MB/?label=expected+size)
+![](https://badgen.net/badge/size/415MB/?label=expected+size)
 
-#### 2. Extract all files in 7z file to same directory
+#### 2. Extract all files in zip file to same directory
 Please extract to a folder that has full access permission.
 For example 'Program Files' can not be used.
 
-![](https://badgen.net/badge/size/409MB/?label=expected+size)
+![](https://badgen.net/badge/size/427MB/?label=expected+size)
 
 #### 3. Run Kivy-Easier.exe
 It will extract rootfs.tar.gz and register to WSL.
