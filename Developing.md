@@ -113,7 +113,7 @@ Compress all system files to the folder you want:
 ```
 tar -cvzf FOLDERYOUWANT/rootfs.tar.gz ./*
 ```
-![](https://badgen.net/badge/size/412MB/?label=expected+size)
+![](https://badgen.net/badge/size/417MB/?label=expected+size)
 
 ## Finishing
 It's ready. "[Launcher.exe](https://github.com/yuk7/wsldl/releases/latest)"(which you can rename) in the same folder as "rootfs.tar.gz" is just what you need.
