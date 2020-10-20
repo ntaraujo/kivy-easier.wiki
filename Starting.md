@@ -96,6 +96,6 @@ Note: the default password is `kivy`
 
 It is needed if you want to install other packages with pacman.
 ```
-.\Kivy-Easier.exe run sudo pacman-key --init
-.\Kivy-Easier.exe run sudo pacman-key --populate
+C:\ke\Kivy-Easier.exe run sudo pacman-key --init
+C:\ke\Kivy-Easier.exe run sudo pacman-key --populate
 ```
