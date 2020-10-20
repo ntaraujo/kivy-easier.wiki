@@ -59,7 +59,7 @@ If asked, confirm you want to run this workaround and if ip and port are right t
 
 Then, allow to run adb from within wsl in the firewall dialog box.
 
-If you are a WL1 user, these messages shouldn't appear.
+If you are a WSL1 user, these messages shouldn't appear.
 
 #### 3. Initialize keyring (Optional)
 Note: the default password is `kivy`
@@ -80,7 +80,7 @@ C:\ke\Kivy-Easier.exe run sudo /ke/config.sh
 ```
 If asked, confirm you want to run this workaround and if ip and port are right typing "y".
 
-If you are a WL1 user, these options shouldn't appear.
+If you are a WSL1 user, these options shouldn't appear.
 
 #### 3. Allow adb in firewall
 If you are using WSL1 this is an unnecessary step.
