@@ -127,7 +127,7 @@ C:\ke\Kivy-Easier.exe run buildozer init
 ```
 C:\ke\Kivy-Easier.exe run buildozer -v android debug
 ```
-Or, if you want to connect with your mobile by usb:
+Or, if you are using WSL2 and want to connect with your mobile by usb:
 ```
 C:\ke\Kivy-Easier.exe run "/ke/adb-server.sh & . /ke/adb-variable.sh; {command}"
 ```
