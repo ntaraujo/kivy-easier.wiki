@@ -129,14 +129,14 @@ C:\ke\Kivy-Easier.exe run buildozer -v android debug
 ```
 Or, if you want to connect with your mobile by usb:
 ```
-C:\ke\Kivy-Easier.exe run . /ke/adb-server.sh & {command}
+C:\ke\Kivy-Easier.exe run "/ke/adb-server.sh & . /ke/adb-variable.sh; {command}"
 ```
 Change {command} to the command which uses adb.
 
 Examples:
 ```
-C:\ke\Kivy-Easier.exe run . /ke/adb-server.sh & buildozer -v android deploy run
+C:\ke\Kivy-Easier.exe run "/ke/adb-server.sh & . /ke/adb-variable.sh; buildozer -v android deploy run"
 ```
 ```
-C:\ke\Kivy-Easier.exe run . /ke/adb-server.sh & buildozer android logcat | grep python
+C:\ke\Kivy-Easier.exe run "/ke/adb-server.sh & . /ke/adb-variable.sh;  buildozer android logcat | grep python"
 ```
