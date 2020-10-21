@@ -13,7 +13,7 @@ To create the distro we must have a Linux environment first. Can be a virtual ma
 The steps can be reproduced in other distros, but we will use Arch Linux.
 I recommend [ArchWSL](https://github.com/yuk7/ArchWSL) for WSL environment
 
-## Creating a minimal distro to buildozer
+## Creating a minimal distro for buildozer
 
 #### 1. download the needed package
 ```
@@ -99,8 +99,8 @@ rm -rf ncurses5-compat-libs
 exit
 rm -rf ROOTFS/root/.cache/*
 rm ROOTFS/etc/machine-id
+rm -r ROOTFS/etc/pacman.d/gnupg
 ```
-![](https://badgen.net/badge/size/1.3GB/?label=expected+size)
 
 ## Exporting the created distro
 Note: remember to uncomment line 35 in "ROOTFS/etc/pacman.conf".
@@ -111,9 +111,8 @@ cd ROOTFS
 ```
 Compress all system files to the folder you want:
 ```
-tar -cvzf FOLDERYOUWANT/rootfs.tar.gz ./*
+tar -cvzf FOLDERYOUWANT/rootfs.tar.gz .
 ```
-![](https://badgen.net/badge/size/417MB/?label=expected+size)
 
 ## Finishing
 It's ready. "[Launcher.exe](https://github.com/yuk7/wsldl/releases/latest)"(which you can rename) in the same folder as "rootfs.tar.gz" is just what you need.
